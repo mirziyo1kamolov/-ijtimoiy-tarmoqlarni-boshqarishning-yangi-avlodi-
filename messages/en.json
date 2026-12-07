@@ -1,0 +1,30 @@
+{
+  "nav": {
+    "dashboard": "Dashboard", "calendar": "Content Calendar", "posts": "Posts",
+    "studio": "AI Studio", "ideas": "Content Ideas", "hashtags": "Hashtags",
+    "campaigns": "Campaigns", "analytics": "Analytics", "brandKit": "Brand Kit",
+    "media": "Media Library", "platforms": "Platforms",
+    "reports": "Reports", "settings": "Settings"
+  },
+  "landing": {
+    "heroTitle": "Create. Plan. Grow.",
+    "heroDescription": "Use SMM AI to plan your social media content, create posts, and manage your marketing in one platform.",
+    "primaryCta": "Get started free",
+    "secondaryCta": "View demo",
+    "featuresTitle": "Every SMM task — in one place",
+    "slogan": "Plan your content. Grow your brand."
+  },
+  "common": {
+    "save": "Save", "cancel": "Cancel", "delete": "Delete",
+    "edit": "Edit", "create": "Create", "search": "Search",
+    "filter": "Filter", "loading": "Loading...", "empty": "No data yet",
+    "language": "Language", "theme": "Theme",
+    "themeLight": "Light", "themeDark": "Dark", "themeSystem": "System"
+  },
+  "dashboard": {
+    "title": "Dashboard", "totalPosts": "Total posts", "drafts": "Drafts",
+    "planned": "Planned", "published": "Published",
+    "campaigns": "Active campaigns", "quickActions": "Quick actions",
+    "newPost": "New post", "newBrand": "New brand", "newCampaign": "New campaign"
+  }
+}

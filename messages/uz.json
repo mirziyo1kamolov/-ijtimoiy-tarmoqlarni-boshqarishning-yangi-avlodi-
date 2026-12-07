@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "dashboard": "Bosh sahifa",
+    "calendar": "Kontent kalendari",
+    "posts": "Postlar",
+    "studio": "AI Studio",
+    "ideas": "Kontent g'oyalari",
+    "hashtags": "Hashtaglar",
+    "campaigns": "Kampaniyalar",
+    "analytics": "Analitika",
+    "brandKit": "Brand Kit",
+    "media": "Media kutubxonasi",
+    "platforms": "Platformalar",
+    "reports": "Hisobotlar",
+    "settings": "Sozlamalar"
+  },
+  "landing": {
+    "heroTitle": "Kontent yarating. Rejalashtiring. Rivojlaning.",
+    "heroDescription": "SMM AI yordamida ijtimoiy tarmoqlaringiz uchun kontent rejasi tuzing, postlar yarating va marketing jarayonlarini bitta platformada boshqaring.",
+    "primaryCta": "Bepul boshlash",
+    "secondaryCta": "Demo ko'rish",
+    "featuresTitle": "Barcha SMM vazifalari — bitta joyda",
+    "slogan": "Kontentingizni rejalashtiring. Brendingizni rivojlantiring."
+  },
+  "common": {
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "delete": "O'chirish",
+    "edit": "Tahrirlash",
+    "create": "Yaratish",
+    "search": "Qidirish",
+    "filter": "Filtr",
+    "loading": "Yuklanmoqda...",
+    "empty": "Hozircha ma'lumot yo'q",
+    "language": "Til",
+    "theme": "Mavzu",
+    "themeLight": "Yorug'",
+    "themeDark": "Qorong'i",
+    "themeSystem": "Tizim"
+  },
+  "dashboard": {
+    "title": "Bosh sahifa",
+    "totalPosts": "Jami postlar",
+    "drafts": "Qoralamalar",
+    "planned": "Rejalashtirilgan",
+    "published": "Nashr etilgan",
+    "campaigns": "Faol kampaniyalar",
+    "quickActions": "Tezkor amallar",
+    "newPost": "Yangi post",
+    "newBrand": "Yangi brend",
+    "newCampaign": "Yangi kampaniya"
+  }
+}

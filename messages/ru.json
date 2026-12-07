@@ -1,0 +1,30 @@
+{
+  "nav": {
+    "dashboard": "Главная", "calendar": "Контент-календарь", "posts": "Посты",
+    "studio": "AI Studio", "ideas": "Идеи контента", "hashtags": "Хештеги",
+    "campaigns": "Кампании", "analytics": "Аналитика", "brandKit": "Бренд-кит",
+    "media": "Медиатека", "platforms": "Платформы",
+    "reports": "Отчёты", "settings": "Настройки"
+  },
+  "landing": {
+    "heroTitle": "Создавайте. Планируйте. Развивайтесь.",
+    "heroDescription": "С помощью SMM AI планируйте контент для соцсетей, создавайте посты и управляйте маркетингом в одной платформе.",
+    "primaryCta": "Начать бесплатно",
+    "secondaryCta": "Смотреть демо",
+    "featuresTitle": "Все SMM-задачи — в одном месте",
+    "slogan": "Планируйте контент. Развивайте свой бренд."
+  },
+  "common": {
+    "save": "Сохранить", "cancel": "Отмена", "delete": "Удалить",
+    "edit": "Редактировать", "create": "Создать", "search": "Поиск",
+    "filter": "Фильтр", "loading": "Загрузка...", "empty": "Пока нет данных",
+    "language": "Язык", "theme": "Тема",
+    "themeLight": "Светлая", "themeDark": "Тёмная", "themeSystem": "Системная"
+  },
+  "dashboard": {
+    "title": "Главная", "totalPosts": "Всего постов", "drafts": "Черновики",
+    "planned": "Запланировано", "published": "Опубликовано",
+    "campaigns": "Активные кампании", "quickActions": "Быстрые действия",
+    "newPost": "Новый пост", "newBrand": "Новый бренд", "newCampaign": "Новая кампания"
+  }
+}
